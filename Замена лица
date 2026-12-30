@@ -1,0 +1,6 @@
+python -m venv .venv
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
+
+pip install python-telegram-bot==22.8 insightface onnxruntime opencv-python numpy
+export TELEGRAM_BOT_TOKEN="6730924403:AAGnmSWNeOoHqfOgGd8VUiZYJwqO_891K18"
+
